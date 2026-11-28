@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-10D777?style=flat-square&logoColor=white)](https://yudan-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-10D777?style=flat-square&logoColor=white)](https://bartolomeus.webuildy.id/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1a1a?style=flat-square&logoColor=white)](https://id.linkedin.com/in/yudanns)
 [![Instagram](https://img.shields.io/badge/Instagram-1a1a1a?style=flat-square&logoColor=white)](https://www.instagram.com/yudanns_)
 [![YouTube](https://img.shields.io/badge/YouTube-1a1a1a?style=flat-square&logoColor=white)](https://www.youtube.com/@yudanns)
